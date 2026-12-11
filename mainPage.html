@@ -10,15 +10,37 @@
     <header>
         <div id="top-header-row"><a><p>Indie Dev Page</p></a></div>
         <nav id="tab-nav">
-            <button class="active">News</button>
-            <button>Projects</button>
-            <button>Collab Forum</button>
-            <button>Account</button>
-            <button>Contact</button>
+            <button onclick="switchSubpage('news')" id="newsButton" class="active">News</button>
+            <button onclick="switchSubpage('projects')" id="projectsButton">Projects</button>
+            <button onclick="switchSubpage('collab')" id="collabButton">Collab Forum</button>
+            <button onclick="switchSubpage('account')" id="accountButton">Account</button>
+            <button onclick="switchSubpage('contact')" id="contactButton">Contact</button>
         </nav>
     </header>
     <div id="content">
-        <iframe src="newsSubPage.html" frameborder="0"></iframe>
+        <iframe id="subpage-iframe" src="newsSubPage.html" frameborder="0"></iframe>
     </div>
 </body>
+<script>
+    function switchSubpage(subpage){
+        var buttons = document.getElementById("tab-nav").children;
+        for(let i=0; i<buttons.length; i++) buttons[i].classList.remove(["active"]);
+        if(subpage == "news"){
+            document.getElementById("newsButton").classList.add(["active"])
+            document.getElementById("subpage-iframe").src = "newsSubPage.html";
+        }else if(subpage == "projects"){
+            document.getElementById("projectsButton").classList.add(["active"])
+            document.getElementById("subpage-iframe").src = "projectsSubPage.html";
+        }else if(subpage == "collab"){
+            document.getElementById("collabButton").classList.add(["active"])
+            document.getElementById("subpage-iframe").src = "collabSubPage.html";
+        }else if(subpage == "account"){
+            document.getElementById("accountButton").classList.add(["active"])
+            document.getElementById("subpage-iframe").src = "accountSubPage.html";
+        }else if(subpage == "contact"){
+            document.getElementById("contactButton").classList.add(["active"])
+            document.getElementById("subpage-iframe").src = "contactSubPage.html";
+        }
+    }
+</script>
 </html>
