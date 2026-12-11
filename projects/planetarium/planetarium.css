@@ -1,0 +1,125 @@
+*{
+    margin:0
+}
+html{
+    height:100%;
+}
+body{
+    background-color: #000011;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100%;
+}
+
+.parent {
+  display: grid;
+  place-items: center;
+}
+.parent > div {
+  grid-area: 1 / 1;
+}
+
+
+@keyframes orbit{
+    to{
+        offset-distance: 100%;
+    }
+}
+
+#sun{
+    width: 20px;
+    height: 20px;
+    background-color: yellow;
+    border-radius: 100%;
+}
+#mercury{
+    width: 5px;
+    height: 5px;
+    background-color: #9B9B96;;
+    border-radius: 100%;
+
+    offset-path: circle(80px);
+    offset-rotate: 0;
+    animation: orbit 4s linear infinite;
+}
+#venus{
+    width: 6px;
+    height: 6px;
+    background-color: #D8B27A;
+    border-radius: 100%;
+
+    offset-path: circle(100px);
+    offset-rotate: 0;
+    animation: orbit 5s linear infinite;
+}
+#earth{
+    width: 7px;
+    height: 7px;
+    background-color: #2586C7;
+    border-radius: 100%;
+
+    offset-path: circle(150px);
+    offset-rotate: 0;
+    animation: orbit 7s linear infinite;
+}
+#moon{
+    width:4px;
+    height:4px;
+    background-color: #9B9B96;;
+    border-radius: 100%;
+
+    offset-path: circle(20px);
+    offset-rotate: 0;
+    animation: orbit 2s linear infinite;
+}
+#mars{
+    width: 6px;
+    height: 6px;
+    background-color: #C65A3A;
+    border-radius: 100%;
+
+    offset-path: circle(200px);
+    offset-rotate: 0;
+    animation: orbit 10s linear infinite;
+}
+#jupiter{
+    width: 14px;
+    height: 14px;
+    background-color: #C99A6B;
+    border-radius: 100%;
+
+    offset-path: circle(240px);
+    offset-rotate: 0;
+    animation: orbit 12s linear infinite;
+}
+#saturn{
+    width: 13px;
+    height: 13px;
+    background-color: #D9C58C;
+    border-radius: 100%;
+
+    offset-path: circle(280px);
+    offset-rotate: 0;
+    animation: orbit 14s linear infinite;
+}
+#uranus{
+    width: 12px;
+    height: 12px;
+    background-color: #8EDDE0;
+    border-radius: 100%;
+
+    offset-path: circle(310px);
+    offset-rotate: 0;
+    animation: orbit 16s linear infinite;
+}
+#neptune{
+    width: 12px;
+    height: 12px;
+    background-color: #4B78C8;
+    border-radius: 100%;
+
+    offset-path: circle(330px);
+    offset-rotate: 0;
+    animation: orbit 18s linear infinite;
+}
