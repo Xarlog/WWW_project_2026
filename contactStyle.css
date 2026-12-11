@@ -1,0 +1,17 @@
+*{
+    margin:0px;
+}
+.contact-data{
+    border-radius: 30px;
+    border: 2px solid white;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+.contact-form{
+    border-top: 1px #cccccc solid;
+    margin-top:30px;
+}
+.contact-form>form{
+    margin-top:30px;
+}

@@ -1,0 +1,11 @@
+.common-bg{
+    background-color: #333333;
+}
+.common-hover:hover{
+    background-color: #ccaaff;
+    color: black;
+}
+.common-round-border{
+    border-radius: 30px;
+    border: 2px #cccccc solid;
+}
