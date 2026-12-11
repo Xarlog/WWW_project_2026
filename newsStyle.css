@@ -1,0 +1,10 @@
+*{
+    margin: 0px;
+}
+
+.news-card{
+    border-radius:30px;
+    border: 2px solid #000000;
+    text-align: center;
+    margin:10px;
+}
