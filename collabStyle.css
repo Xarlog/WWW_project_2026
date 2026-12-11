@@ -1,0 +1,13 @@
+*{margin:0}
+.collab-card{
+    width: 350px;
+    text-align: center;
+    margin:30px;
+}
+.collab-card>p:not(:last-child){
+    border-bottom: 1px #cccc solid;
+}
+.collab-card>button{
+    border-radius: 10px;
+    width:120px;
+}

@@ -9,3 +9,11 @@
     border-radius: 30px;
     border: 2px #cccccc solid;
 }
+.common-flex-wrap{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.common-middle{
+    text-align: center;
+}
